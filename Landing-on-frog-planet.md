@@ -23,3 +23,10 @@ https://jfrog.com/container-registry/
 * what is the definition for remote, local, virt HERE in frogs land ? #2solve
 
 ---
+
+what is def of repos?
+
+* Local
+* Remote
+* Virtual
+* Distribution
