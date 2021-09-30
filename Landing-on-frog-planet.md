@@ -30,3 +30,7 @@ what is def of repos?
 * Remote
 * Virtual
 * Distribution
+
+---
+30.9.2021, 14:37
+---
